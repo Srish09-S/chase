@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNAKE</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-image:linear-gradient(#0c0324,#311b92,#0c0324)
+        }
+
+        .canvas-wrapper{
+            display: flex;
+            justify-content: center; 
+            align-items: center;      
+            height: 100vh;             
+        }
+
+        canvas{
+            background-image: linear-gradient(#c74848, red, rgb(235, 69, 69));
+            background-image:url('bg.jpg');
+            background-size: cover;
+            display: block;  
+
+        }         
+    </style>
+</head>
+<body>
+    <div class="canvas-wrapper">
+        <canvas width="1300" height="600"></canvas>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>
