@@ -3,7 +3,7 @@
 **Chase** is a simple arcade-style game inspired by the classic Snake gameplay, featuring a unique **space-themed twist**. In this game, the **Earth chases the Moon**, and the player must control Earth to catch the Moon while avoiding collisions and surviving for as long as possible.
 
 The project demonstrates fundamental game development concepts such as movement mechanics, collision detection, score tracking, and interactive gameplay.
-
+  
 ---
 
 ## 🎮 Gameplay
